@@ -1,7 +1,11 @@
-# Fysisk Hitster Printer
+# Print Photos to a Bluetooth Thermal Printer with Next.js and Raspberry Pi
+
+![Photo of the project in action](/wall.jpeg)
+
+This is a very fun project, that uses a thermal printer to print portraits of our guests. It functions as our guest book. ☺️
 
 A small [Next.js](https://nextjs.org) app plus a Raspberry Pi poller that together let
-someone upload (or snap) a photo from a phone browser and have it print on a Bluetooth
+someone snap a photo from a phone browser and have it print on a Bluetooth
 thermal printer.
 
 The web app stores each uploaded photo as a "print job" in Vercel Blob storage. A
